@@ -1,3 +1,6 @@
 User-agent: *
+Disallow: /facility/
+Disallow: /admin/
+Disallow: /api/
 Allow: /
-Sitemap: https://formly.vercel.app/sitemap.xml
+Sitemap: https://carecompass.example/sitemap.xml
